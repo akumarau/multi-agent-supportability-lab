@@ -1,0 +1,29 @@
+[
+  {
+    "repository": "microsoft/PowerToys",
+    "number": 10001,
+    "title": "FancyZones editor crashes after monitor reconnect",
+    "body": "PowerToys version 0.80.1. Steps: disconnect a second monitor, reconnect it, then open the editor. Diagnostic logs attached in the original public issue.",
+    "labels": ["Issue-Bug", "Product-FancyZones"],
+    "comments": [],
+    "url": "https://github.com/microsoft/PowerToys/issues/10001"
+  },
+  {
+    "repository": "microsoft/PowerToys",
+    "number": 10002,
+    "title": "Documentation guide for configuring Awake is unclear",
+    "body": "The public documentation does not explain the keep-screen-on setting.",
+    "labels": ["Documentation"],
+    "comments": [],
+    "url": "https://github.com/microsoft/PowerToys/issues/10002"
+  },
+  {
+    "repository": "microsoft/PowerToys",
+    "number": 10003,
+    "title": "Feature request: add support for another keyboard layout",
+    "body": "Please add support for an additional layout in Keyboard Manager.",
+    "labels": ["Idea-New PowerToy"],
+    "comments": [],
+    "url": "https://github.com/microsoft/PowerToys/issues/10003"
+  }
+]

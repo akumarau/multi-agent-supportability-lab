@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "multi-agent-supportability-lab"
+version = "0.1.0"
+description = "An offline-first lab for evaluating multi-agent, multi-model supportability analysis."
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+dependencies = ["fastapi>=0.115,<1", "pydantic>=2.9,<3", "pyyaml>=6,<7", "streamlit>=1.39,<2", "uvicorn>=0.30,<1"]
+
+[project.optional-dependencies]
+dev = ["httpx>=0.27,<1", "pytest>=8.3,<9", "pytest-cov>=5,<7", "ruff>=0.7,<1"]
+
+[project.scripts]
+supportgraph-eval = "supportgraph.evaluation.runner:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/supportgraph"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

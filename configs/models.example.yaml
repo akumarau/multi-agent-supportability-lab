@@ -1,0 +1,8 @@
+routes:
+  baseline: {provider: local, model: deterministic-v1}
+  intake: {provider: local, model: fast-structured-placeholder}
+  duplicate: {provider: local, model: similarity-judge-placeholder}
+  investigator: {provider: local, model: reasoning-placeholder}
+  documentation: {provider: local, model: retrieval-placeholder}
+  critic: {provider: local, model: independent-critic-placeholder}
+  reporter: {provider: local, model: writer-placeholder}

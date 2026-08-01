@@ -1,0 +1,3 @@
+modes: [baseline, multi_agent]
+metrics: [category_accuracy, recommendation_accuracy, evidence_coverage]
+repetitions: 1

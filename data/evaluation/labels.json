@@ -1,0 +1,5 @@
+[
+  {"issue_number": 10001, "category": "bug", "recommendation": "investigate"},
+  {"issue_number": 10002, "category": "documentation_gap", "recommendation": "document"},
+  {"issue_number": 10003, "category": "feature_request", "recommendation": "route_elsewhere"}
+]

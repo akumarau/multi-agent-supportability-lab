@@ -1,0 +1,4 @@
+version: 1
+max_model_calls: 6
+human_approval_required: true
+steps: [intake, duplicate, investigator, documentation, critic, reporter]
