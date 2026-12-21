@@ -2,6 +2,9 @@
 
 **SupportGraph** is an offline-first experiment for turning public GitHub issues into evidence-backed engineering supportability briefs. It compares a single-model baseline with a bounded, specialised multi-agent workflow and makes model routing explicit rather than decorative.
 
+Background article: [Supportability Is Not Just a Cost Centre](https://www.linkedin.com/pulse/supportability-just-cost-centre-anupam-kumar-updpe/).
+New articles arrive monthly in [The Evidence Ledger](https://www.linkedin.com/newsletters/7536721100077158400/), my LinkedIn newsletter.
+
 > Status: foundation release. Agent boundaries, evaluation hooks, API and UI are functional; hosted providers, semantic duplicate search, retrieval and a human-labelled benchmark are planned extensions.
 
 ## Why this repository exists
@@ -91,6 +94,13 @@ This release does not fetch live GitHub data, calculate embeddings, diagnose rea
 ## Contributing and safety
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and [the threat model](docs/threat-model.md). Never submit confidential issue data, credentials or unsanitised logs. Model output is advisory and requires human review.
+
+## Follow the work
+
+- **Read the article:** [Supportability Is Not Just a Cost Centre](https://www.linkedin.com/pulse/supportability-just-cost-centre-anupam-kumar-updpe/)
+- **Get the next one:** [The Evidence Ledger](https://www.linkedin.com/newsletters/7536721100077158400/), my monthly LinkedIn newsletter. Each edition links the code behind it.
+- **Useful?** Star this repo, or [follow me on GitHub](https://github.com/akumarau).
+- **Questions or corrections:** [open an issue](https://github.com/akumarau/multi-agent-supportability-lab/issues/new).
 
 ## License
 
